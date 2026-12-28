@@ -1,11 +1,23 @@
 # Epsilon para Windows
 
-[Descargar Epsilon 3.0.14](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/v3.0.14/Epsilon_3.0.14.exe)
+## Descargas de la versión 3.0.16
 
-El autoextraíble público contiene los programas y bibliotecas de la versión 3.0.14. Para actualizar, cerrá Epsilon en todos los puestos, respaldá la instalación y extraé el paquete en una carpeta temporal. Conservá los datos, la configuración y las licencias de tu instalación.
+| Archivo | Para qué sirve |
+| --- | --- |
+| [Epsilon 3.0.16](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/v3.0.16/Epsilon_3.0.16.exe) | Autoextraíble con la aplicación y AsistenteTPS. |
+| [AsistenteTPS 3.0.16](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/v3.0.16/AsistenteTPS_3.0.16.zip) | ZIP independiente con el asistente, el perfil, los motores y las bibliotecas necesarias. |
 
-La facturación con Bit7 requiere la licencia y el registro de sus componentes en cada instalación. El paquete público excluye licencias, scripts, archivos de desarrollo y datos de clientes.
+[Ver la publicación y todos sus adjuntos](https://github.com/carlinbarroso/Epsilon-Descargas/releases/tag/v3.0.16)
 
-SHA-256 del autoextraíble
+Para actualizar Epsilon, cerralo en todos los puestos, respaldá la instalación y extraé el autoextraíble en una carpeta temporal. Conservá tus datos, configuración y licencias.
 
-1F1427AF9D2EEDFBBEBCA824E0C99F89B27FED18117B5897975D9CDE85682319
+Para usar AsistenteTPS por separado, extraé todo el ZIP en una misma carpeta y ejecutá `AsistenteTPS.exe`. El perfil permite detección automática y selección de copias registradas de `Epsilon_63.dct`, `Epsilon_64.dct` y `Epsilon_6B.dct`. El destino es el esquema de `Epsilon_65.dct`. El ZIP incluye instrucciones en `LEEME.txt`.
+
+La facturación con Bit7 requiere la licencia y el registro de sus componentes en cada instalación. Los paquetes públicos excluyen licencias y datos de clientes.
+
+## Huellas SHA-256
+
+| Archivo | SHA-256 |
+| --- | --- |
+| `Epsilon_3.0.16.exe` | `3701c14e55de1c3242d5c7b1b8974da2ecb00c03f053a35bac2161712dad4b00` |
+| `AsistenteTPS_3.0.16.zip` | `295f5fba602a318718bf95cb004ac874b3d77f38698d1dd317e7d7b4cdacb1f3` |
