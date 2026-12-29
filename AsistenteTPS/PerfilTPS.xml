@@ -1,0 +1,77 @@
+<perfil destino="Epsilon v3.0.16 / Epsilon_65.dct" tag="v3.0.16" diccionario="Epsilon_65.dct" comprobador="ComprobarTPS.exe">
+  <esquema archivo="Acopio.tps" id="sha256:c50d77fc5f2272e5aa37259faeed11a836e9a74a548a62de7c322b083153615f" />
+  <esquema archivo="Actualiz.tps" id="sha256:a94adc4806223ab2c137d888a323ce55f59ff5f47daf2251b244a6e8236e0aa9" />
+  <esquema archivo="Art_Fotos.tps" id="sha256:26d06418d1c5a94930059f6cfaf37ce466d4c4df4d09daac5baad6c6c5677fa1" />
+  <esquema archivo="ART1.tps" id="sha256:803f51eaa70884c532c791b8cb0a5e3e0100d32ff8f5b9fc4cdb3d758e84ec6a" />
+  <esquema archivo="Cabec_Acopio.tps" id="sha256:5951c8b4e7d9fa0978a07e8ab5dc97e322fdae9dcff476964e41bef354ab5884" />
+  <esquema archivo="CabeceraAcopio.tps" id="sha256:5951c8b4e7d9fa0978a07e8ab5dc97e322fdae9dcff476964e41bef354ab5884" />
+  <esquema archivo="CbRetiros.tps" id="sha256:9a3c89df300d2a0894db58fc21ec6ca07e1af17c7bc057b9dd0b93788d4125da" />
+  <esquema archivo="Clientes.tps" id="sha256:a94f433759676f0fcdbba5a93a77e0caa2f382a384e8d650b7a1ce4184f1d569" />
+  <esquema archivo="CodBar.tps" id="sha256:602584443de2442647f6d001f3f6ff83c24b95c33d6fc3c0c738ac75afc2b865" />
+  <esquema archivo="Compras.tps" id="sha256:f53f441ae83db8f7f951fc46b0e6dc6594bc68536494de02c070a88f708dbb6d" />
+  <esquema archivo="Comprob.tps" id="sha256:d065accb515ecad0fcf153d476a98361908976956ac33254910f64bb81c59aea" />
+  <esquema archivo="Correc.tps" id="sha256:d18cdc9de634b03dc5638753f160e90fd30a64f525b71b8855dcb8161203b205" />
+  <esquema archivo="Cuentas.tps" id="sha256:baa4c015c8b1c8a39b1833dbdda4823d3cb61e242df61f5f5b2df6bc65a0e899" />
+  <esquema archivo="Desc.tps" id="sha256:424285edf4c810a524f2a75fe09b3d253fba00363b6e66bd586e8c26db5b9d19" />
+  <esquema archivo="Descuentos.tps" id="sha256:424285edf4c810a524f2a75fe09b3d253fba00363b6e66bd586e8c26db5b9d19" />
+  <esquema archivo="DetalleC.tps" id="sha256:203f3277e72bb0f6abd060419909d934b471dc66b302cd05e643adaf40af17a3" />
+  <esquema archivo="DetalleCompra.tps" id="sha256:203f3277e72bb0f6abd060419909d934b471dc66b302cd05e643adaf40af17a3" />
+  <esquema archivo="DetalleCompras.tps" id="sha256:203f3277e72bb0f6abd060419909d934b471dc66b302cd05e643adaf40af17a3" />
+  <esquema archivo="Duplic.tps" id="sha256:2c15bb9fab9c07d3be1630fda807c4e8a62d23a936a834744d7f1f4935e85cee" />
+  <esquema archivo="Duplica.tps" id="sha256:2c15bb9fab9c07d3be1630fda807c4e8a62d23a936a834744d7f1f4935e85cee" />
+  <esquema archivo="Eval_Stock.tps" id="sha256:c72122b606c67c837e3a184b8a8457acba10dc129261ce2955db4f5d245c23bf" />
+  <esquema archivo="FechasDescuentos.tps" id="sha256:83017b593e7a250bd2776aa231fb7f42fbe82e820e8421956130a626206caa79" />
+  <esquema archivo="Fotos_Articulos.tps" id="sha256:183ae9b25d5124b7aca43f7e825b93d3452d55fe5921208a28554f5e0e7c3f4c" />
+  <esquema archivo="IMAGENES.tps" id="sha256:3649efefc456900e0350923f75d78af99390c04d7172533bb02d58d76174fa94" />
+  <esquema archivo="Log.tps" id="sha256:5af02b01157b3dd1dd16a9e712fd4afd0ad7c0961eae70e630dfd9c1646dd7c8" />
+  <esquema archivo="Modific.tps" id="sha256:675894a76a14a5752870b544f82c64707244c26a8a81e249a1cc36cd0ac0bb64" />
+  <esquema archivo="Movimien.tps" id="sha256:0ba8bd3f2a9009b9dbffeb9656cbed7a08857d1f210e8fe81bbe0e77ad45d784" />
+  <esquema archivo="Movimientos.tps" id="sha256:0ba8bd3f2a9009b9dbffeb9656cbed7a08857d1f210e8fe81bbe0e77ad45d784" />
+  <esquema archivo="NDC.tps" id="sha256:f4fb607687e639d74467661505ed48a85b248bf83fdd90aeba9726fac34b7c81" />
+  <esquema archivo="NdcItms.tps" id="sha256:3d783dcc077593f52c749697773246c061a253be27a37b7225023175b155e26b" />
+  <esquema archivo="NPpre.tps" id="sha256:47e42b3b28e6bd5addf1dab345d44b3794b27e0686fca230b3550390f122a429" />
+  <esquema archivo="NPpresupuesto.tps" id="sha256:47e42b3b28e6bd5addf1dab345d44b3794b27e0686fca230b3550390f122a429" />
+  <esquema archivo="Npre.tps" id="sha256:47e42b3b28e6bd5addf1dab345d44b3794b27e0686fca230b3550390f122a429" />
+  <esquema archivo="NT_Desc.tps" id="sha256:afa8426ba380a78ed9a1728a8d6779294718461e7843160cbfd47fa1ad9a700d" />
+  <esquema archivo="NTicket.tps" id="sha256:eb32a2213d498b234b4ab9023d5452bcb912ed2a63b445d7c06f2be82498b4bd" />
+  <esquema archivo="NtPagos.tps" id="sha256:11f6a92559b4e9cbc6925a84a833cdc881991a3fdf3a03c0e7526d456a7ead9c" />
+  <esquema archivo="Ofertas.tps" id="sha256:f1ed2d39db1a5b2d2af7b2a535e12e464e0ddf174fc9afa626bdd20fe4fa2d60" />
+  <esquema archivo="Pagos.tps" id="sha256:95713c49be2cca105bf0f1ecd87f0bdb130c08e71562a974a9d9d56246524847" />
+  <esquema archivo="PCtaCte.tps" id="sha256:c150c74110b6c054e803a22b028ccf2d26604ca55dd3481443ddce75f78ed822" />
+  <esquema archivo="PrItem.tps" id="sha256:62096f1428531a77ad202c89e1173c10d66e3db0a9e89866875ff0673890f337" />
+  <esquema archivo="Proveed.tps" id="sha256:b860ea066195798fefcc48ee8360f85db572526402cc98f811067069246e2870" />
+  <esquema archivo="Proveedores.tps" id="sha256:b860ea066195798fefcc48ee8360f85db572526402cc98f811067069246e2870" />
+  <esquema archivo="PtoVta.tps" id="sha256:df6dc64c605dbb49dd1241ca8e073c88560d4ad4a05de5266cfb92e348456290" />
+  <esquema archivo="PuntoVta.tps" id="sha256:df6dc64c605dbb49dd1241ca8e073c88560d4ad4a05de5266cfb92e348456290" />
+  <esquema archivo="Recibos.tps" id="sha256:e03230ded48ffc021e184b2e079501ecd92d8e7fda4e87253b6e26ad6c3d7476" />
+  <esquema archivo="Registro.tps" id="sha256:c331e573836395952700470bda1626c1772708c4e4bc16523b7201d2b0e2c23b" />
+  <esquema archivo="Retiros.tps" id="sha256:acab5588611d4b3a9e39846a96074e4432c62a4791587e0ed5d217348d16ddcc" />
+  <esquema archivo="Rubro.tps" id="sha256:a84908a3b11d94a503d1801885b781748f4ade915814b981344376b3a2084149" />
+  <esquema archivo="Ticket.tps" id="sha256:efa1bfb1c230f230cdc63e17ad3ac4a3262597b86e8177ea79476bdc3bd926e4" />
+  <esquema archivo="Turnos.tps" id="sha256:9ce341babe0017dc9b8e122b5dc97bdcd1b1619b15671242e8475ec8cc21db58" />
+  <esquema archivo="Union.tps" id="sha256:4c147fe0e4f624bc463e270a68d8407dea48c8c7b5cb477e3fff98b7b390fe23" />
+  <esquema archivo="Usr.tps" id="sha256:19c237aade4756c32d96927317e6ab55ae4511d7102b42a57eb2843c1c1a9197" />
+  <esquema archivo="Usuarios.tps" id="sha256:cd385bac2176139e9b0849e015163c379f2f7c1e075c3ce44303e8bb68f103e9" />
+  <esquema archivo="Vales.tps" id="sha256:17d781099fcbab1879298d433be6e819a17fe159d899a7a7d730ce4add467257" />
+  <esquema archivo="Z.tps" id="sha256:3e681bec402e1588754199f5c251b9e7fa1018da3e4140d085f73c7a5cad99ed" />
+  <esquema archivo="Zetas.tps" id="sha256:3e681bec402e1588754199f5c251b9e7fa1018da3e4140d085f73c7a5cad99ed" />
+  <origen diccionario="Epsilon_6B.dct" sha256="6872A772FF97D9AE06C533AC0AF4BF7FD9A702D6247D241BE2A0FE5EB53CBEE9" />
+  <origen diccionario="Epsilon_6B.dct" sha256="1D6B66A3495D363145CDFD17885710327DF9A51BA4D3624B5331096697692DCD" />
+  <origen diccionario="Epsilon_63.dct" sha256="A471032110A718A5965199A9101A10177AF008B879C8E2204170238D71353E82" />
+  <origen diccionario="Epsilon_64.dct" sha256="6C764AC206E6DDC3323D0331D9D810F206DDE99840B98532E9D7426BE5D2B471" />
+  <origen diccionario="Epsilon_6B.dct" sha256="789B80E8BA00FC58C13FB2AF427C1DB200983117C2315F29E1CD03D093F3ACF7" />
+  <tabla archivo="Art1.tps">
+    <migracion diccionario="Epsilon_6B.dct" origen="Epsilon_6B.dct / esquema Art1-63" motor="ActualizarTPS.exe" modo="Art1-63-65" />
+    <migracion diccionario="Epsilon_63.dct" origen="Epsilon_63.dct / esquema Art1-63-65" motor="ActualizarTPS.exe" modo="Art1-63-65" />
+  </tabla>
+  <tabla archivo="Ticket.tps">
+    <migracion diccionario="Epsilon_6B.dct" origen="Epsilon_6B.dct / esquema Ticket-64" motor="ActualizarTPS.exe" modo="Ticket-64-65" />
+    <migracion diccionario="Epsilon_64.dct" origen="Epsilon_64.dct / esquema Ticket-64-65" motor="ActualizarTPS.exe" modo="Ticket-64-65" />
+  </tabla>
+  <tabla archivo="Recibos.tps">
+    <migracion diccionario="Epsilon_6B.dct" origen="Epsilon_6B.dct" motor="ActualizarTPS.exe" modo="Recibos-6B-65" />
+  </tabla>
+  <tabla archivo="Fotos_Articulos.tps">
+    <migracion diccionario="Epsilon_6B.dct" origen="Epsilon_6B.dct" motor="ActualizarTPS.exe" modo="FotosArticulos-6B-65" />
+  </tabla>
+</perfil>

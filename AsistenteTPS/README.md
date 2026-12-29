@@ -1,0 +1,27 @@
+# Asistente TPS 3.0.16.1
+
+El asistente comprueba y convierte archivos TopSpeed para Epsilon 3.0.16. El perfil de destino usa el esquema de `Epsilon_65.dct`.
+
+## Conversión parcial
+
+Si el análisis identifica TPS con migración disponible y TPS del catálogo que quedan pendientes, el botón **Convertir** queda habilitado. El asistente muestra la advertencia y pide confirmación antes de preparar los resultados. Si el operador rechaza la operación, vuelve al informe del análisis.
+
+Al confirmar, los TPS reconocidos se convierten y los que ya son compatibles se copian. El asistente valida cada archivo de salida. El informe documenta los pendientes y `VersionTPS.xml` marca la salida como parcial. Los fallos de lectura impiden la conversión del lote.
+
+Las copias se generan en una carpeta de resultados. La acción **Sobrescribir TPS de origen** es independiente y respalda cada original que esté por reemplazar.
+
+## Compilar en Windows
+
+Desde esta carpeta, usá el compilador de .NET Framework con destino x86. El asistente usa Windows Forms y los motores Clarion que acompañan la distribución.
+
+```powershell
+& "$env:windir\Microsoft.NET\Framework\v4.0.30319\csc.exe" /nologo /target:winexe /platform:x86 /optimize+ /codepage:65001 /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.Xml.Linq.dll /out:AsistenteTPS.exe AsistenteTPS.cs
+```
+
+Colocá el ejecutable compilado junto a `PerfilTPS.xml`, `ComprobarTPS.exe`, `ActualizarTPS.exe`, `ClaRUN.dll` y `ClaTPS.dll`. El ZIP de la publicación incluye todos los componentes necesarios para el operador.
+
+## Archivos
+
+- [Instrucciones de uso](LEEME.txt)
+- [Código del asistente](AsistenteTPS.cs)
+- [Perfil de conversión](PerfilTPS.xml)

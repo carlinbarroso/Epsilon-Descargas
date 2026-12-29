@@ -1,5 +1,15 @@
 # Epsilon para Windows
 
+## Asistente TPS 3.0.16.1
+
+Esta actualización del asistente permite convertir los TPS reconocidos aunque el lote contenga tablas pendientes. Al convertir, el operador recibe una advertencia con los nombres de los archivos que quedarán fuera y debe confirmar la operación. El asistente valida las salidas, copia los TPS compatibles e identifica los pendientes en `InformeTPS.txt`.
+
+- [Descargar AsistenteTPS 3.0.16.1](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/asistentetps-v3.0.16.1/AsistenteTPS_3.0.16.1.zip)
+- [Instrucciones de uso](AsistenteTPS/LEEME.txt)
+- [Código fuente, compilación y notas de versión](AsistenteTPS/README.md)
+
+Extraé todo el ZIP en una misma carpeta y ejecutá `AsistenteTPS.exe`. La aplicación Epsilon y el esquema de destino siguen siendo los de la versión 3.0.16. Para verificar el ZIP, su SHA-256 es `0A4931AE6F7DC71039445DB0A2590BF4E691B8950DF1B7D8C9CFDBF79422ED68`.
+
 ## Descargas de la versión 3.0.16
 
 | Archivo | Para qué sirve |

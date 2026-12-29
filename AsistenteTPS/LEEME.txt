@@ -1,0 +1,21 @@
+Asistente TPS 3.0.16.1 para Epsilon 3.0.16
+
+Extraé todo el ZIP en una misma carpeta y ejecutá AsistenteTPS.exe.
+Cerrá Epsilon en todos los puestos y conservá un respaldo recuperable.
+
+1. Elegí la carpeta que contiene los TPS y pulsá Analizar. Para detección
+   automática, dejá el diccionario de origen sin seleccionar. La opción
+   manual acepta copias registradas de Epsilon_63.dct, Epsilon_64.dct
+   o Epsilon_6B.dct.
+2. Pulsá Convertir. Si hay TPS del catálogo sin migración identificada,
+   el asistente advertirá cuáles quedan pendientes y pedirá confirmación.
+   Podés rechazar la conversión parcial y volver al informe.
+3. Si confirmás, el asistente convierte los TPS reconocidos, copia los
+   compatibles y valida cada salida. Los pendientes quedan fuera de la
+   carpeta de resultados. Los errores de lectura interrumpen la operación.
+4. Abrí la carpeta de resultados y revisá InformeTPS.txt. La conversión
+   prepara copias. La opción Sobrescribir TPS de origen, si la elegís,
+   reemplaza solamente los archivos convertidos y respalda sus originales.
+
+El esquema de destino sigue siendo Epsilon_65.dct. El paquete contiene
+el asistente, el perfil, los dos motores y sus bibliotecas.
