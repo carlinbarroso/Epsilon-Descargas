@@ -16,7 +16,7 @@ Extraé todo el ZIP en una misma carpeta y ejecutá `AsistenteTPS.exe`. La aplic
 | --- | --- |
 | [Epsilon 3.0.16](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/v3.0.16/Epsilon_3.0.16.exe) | Autoextraíble con la aplicación y AsistenteTPS. |
 | [AsistenteTPS 3.0.16](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/v3.0.16/AsistenteTPS_3.0.16.zip) | ZIP independiente con el asistente, el perfil, los motores y las bibliotecas necesarias. |
-| [Epsilon Migrador de Clientes 3.0.16](https://github.com/carlinbarroso/EpsilonMigradorClientes-Descargas/releases/download/v3.0.16/EpsilonMigradorClientes-3.0.16.zip) | ZIP para actualizar archivos TPS de puestos clientes a Epsilon 3.0.16. |
+| [Epsilon Migrador de Clientes 3.0.16, revisión 1](https://github.com/carlinbarroso/EpsilonMigradorClientes-Descargas/releases/download/v3.0.16-rev1/EpsilonMigradorClientes-3.0.16-rev1.zip) | ZIP para actualizar archivos TPS de puestos clientes a Epsilon 3.0.16. |
 
 [Ver la publicación de Epsilon y sus adjuntos](https://github.com/carlinbarroso/Epsilon-Descargas/releases/tag/v3.0.16)
 
@@ -32,4 +32,4 @@ La facturación con Bit7 requiere la licencia y el registro de sus componentes e
 | --- | --- |
 | `Epsilon_3.0.16.exe` | `3701c14e55de1c3242d5c7b1b8974da2ecb00c03f053a35bac2161712dad4b00` |
 | `AsistenteTPS_3.0.16.zip` | `295f5fba602a318718bf95cb004ac874b3d77f38698d1dd317e7d7b4cdacb1f3` |
-| `EpsilonMigradorClientes-3.0.16.zip` | `12644be45fee08cf4ff9ea1a3ba27ebde02b0ccfaf260f79f82b6bd9a4f3ba1a` |
+| `EpsilonMigradorClientes-3.0.16-rev1.zip` | `f4648172e744dc9d60034f03f0c0c76b6cb1ee623af5885343ae3421f089feac` |
