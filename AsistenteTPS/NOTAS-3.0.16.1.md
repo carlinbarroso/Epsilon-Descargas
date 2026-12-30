@@ -6,6 +6,8 @@
 
 Extraé el ZIP completo y ejecutá `AsistenteTPS.exe`. El destino es Epsilon 3.0.16 con el esquema de `Epsilon_65.dct`.
 
-[Instrucciones del operador](https://github.com/carlinbarroso/Epsilon-Descargas/blob/asistentetps-v3.0.16.1/AsistenteTPS/LEEME.txt) · [Código y compilación](https://github.com/carlinbarroso/Epsilon-Descargas/blob/asistentetps-v3.0.16.1/AsistenteTPS/README.md)
+**Ofertas y retiros.** `Ofertas.tps` y `Retiros.tps` son prescindibles y pueden quedar sin migrar. Si corresponde retirarlos, el operador los elimina manualmente en cada instalación.
+
+[Instrucciones del operador](https://github.com/carlinbarroso/Epsilon-Descargas/blob/main/AsistenteTPS/LEEME.txt) · [Código y compilación](https://github.com/carlinbarroso/Epsilon-Descargas/blob/asistentetps-v3.0.16.1/AsistenteTPS/README.md)
 
 SHA-256 de `AsistenteTPS_3.0.16.1.zip`: `0A4931AE6F7DC71039445DB0A2590BF4E691B8950DF1B7D8C9CFDBF79422ED68`

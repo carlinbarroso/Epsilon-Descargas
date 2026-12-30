@@ -17,5 +17,9 @@ Cerrá Epsilon en todos los puestos y conservá un respaldo recuperable.
    prepara copias. La opción Sobrescribir TPS de origen, si la elegís,
    reemplaza solamente los archivos convertidos y respalda sus originales.
 
+Ofertas.tps y Retiros.tps son prescindibles y pueden quedar sin migrar.
+Si corresponde retirarlos, el operador los elimina manualmente en cada
+instalación.
+
 El esquema de destino sigue siendo Epsilon_65.dct. El paquete contiene
 el asistente, el perfil, los dos motores y sus bibliotecas.

@@ -8,6 +8,8 @@ Si el análisis identifica TPS con migración disponible y TPS del catálogo que
 
 Al confirmar, los TPS reconocidos se convierten y los que ya son compatibles se copian. El asistente valida cada archivo de salida. El informe documenta los pendientes y `VersionTPS.xml` marca la salida como parcial. Los fallos de lectura impiden la conversión del lote.
 
+**Ofertas y retiros.** `Ofertas.tps` y `Retiros.tps` son prescindibles y pueden quedar sin migrar. Si corresponde retirarlos, el operador los elimina manualmente en cada instalación.
+
 Las copias se generan en una carpeta de resultados. La acción **Sobrescribir TPS de origen** es independiente y respalda cada original que esté por reemplazar.
 
 ## Compilar en Windows
