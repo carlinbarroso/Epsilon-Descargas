@@ -10,4 +10,6 @@ Extraé el ZIP completo y ejecutá `AsistenteTPS.exe`. El destino es Epsilon 3.0
 
 [Instrucciones del operador](https://github.com/carlinbarroso/Epsilon-Descargas/blob/main/AsistenteTPS/LEEME.txt) · [Código y compilación](https://github.com/carlinbarroso/Epsilon-Descargas/blob/asistentetps-v3.0.16.1/AsistenteTPS/README.md)
 
-SHA-256 de `AsistenteTPS_3.0.16.1.zip`: `0A4931AE6F7DC71039445DB0A2590BF4E691B8950DF1B7D8C9CFDBF79422ED68`
+[Descargar ZIP con la guía actualizada](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/asistentetps-v3.0.16.1/AsistenteTPS_3.0.16.1-doc1.zip)
+
+SHA-256 de `AsistenteTPS_3.0.16.1-doc1.zip`: `ce5e85d87143757947caade68f3604e1392c1a5f1a962754842535714dd8b03f`

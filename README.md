@@ -5,7 +5,7 @@
 | Producto | Instalador o ZIP | Publicación en GitHub |
 | --- | --- | --- |
 | Epsilon 3.0.16 | [Descargar instalador](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/v3.0.16/Epsilon_3.0.16.exe) | [Epsilon 3.0.16](https://github.com/carlinbarroso/Epsilon-Descargas/releases/tag/v3.0.16) |
-| AsistenteTPS 3.0.16.1 | [Descargar ZIP](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/asistentetps-v3.0.16.1/AsistenteTPS_3.0.16.1.zip) | [AsistenteTPS 3.0.16.1](https://github.com/carlinbarroso/Epsilon-Descargas/releases/tag/asistentetps-v3.0.16.1) |
+| AsistenteTPS 3.0.16.1 | [Descargar ZIP con la guía actualizada](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/asistentetps-v3.0.16.1/AsistenteTPS_3.0.16.1-doc1.zip) | [AsistenteTPS 3.0.16.1](https://github.com/carlinbarroso/Epsilon-Descargas/releases/tag/asistentetps-v3.0.16.1) |
 | Epsilon Migrador de Clientes 3.0.16, revisión 1 | [Descargar ZIP](https://github.com/carlinbarroso/EpsilonMigradorClientes-Descargas/releases/download/v3.0.16-rev1/EpsilonMigradorClientes-3.0.16-rev1.zip) | [Guía de uso y notas de la revisión 1](https://github.com/carlinbarroso/EpsilonMigradorClientes-Descargas/releases/tag/v3.0.16-rev1) |
 
 Para actualizar Epsilon, cerralo en todos los puestos, respaldá la instalación y extraé el autoextraíble en una carpeta temporal. Conservá tus datos, configuración y licencias.
@@ -32,5 +32,5 @@ La facturación con Bit7 requiere la licencia y el registro de sus componentes e
 | Archivo | SHA-256 |
 | --- | --- |
 | `Epsilon_3.0.16.exe` | `3701c14e55de1c3242d5c7b1b8974da2ecb00c03f053a35bac2161712dad4b00` |
-| `AsistenteTPS_3.0.16.1.zip` | `0a4931ae6f7dc71039445db0a2590bf4e691b8950df1b7d8c9cfdbf79422ed68` |
+| `AsistenteTPS_3.0.16.1-doc1.zip` | `ce5e85d87143757947caade68f3604e1392c1a5f1a962754842535714dd8b03f` |
 | `EpsilonMigradorClientes-3.0.16-rev1.zip` | `f4648172e744dc9d60034f03f0c0c76b6cb1ee623af5885343ae3421f089feac` |
