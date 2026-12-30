@@ -1,4 +1,4 @@
-Asistente TPS 3.0.16.1 para Epsilon 3.0.16
+Asistente TPS 3.0.16.2 para Epsilon 3.0.16
 
 Extraé todo el ZIP en una misma carpeta y ejecutá AsistenteTPS.exe.
 Cerrá Epsilon en todos los puestos y conservá un respaldo recuperable.
@@ -13,9 +13,13 @@ Cerrá Epsilon en todos los puestos y conservá un respaldo recuperable.
 3. Si confirmás, el asistente convierte los TPS reconocidos, copia los
    compatibles y valida cada salida. Los pendientes quedan fuera de la
    carpeta de resultados. Los errores de lectura interrumpen la operación.
-4. Abrí la carpeta de resultados y revisá InformeTPS.txt. La conversión
-   prepara copias. La opción Sobrescribir TPS de origen, si la elegís,
-   reemplaza solamente los archivos convertidos y respalda sus originales.
+4. Al finalizar, el aviso Copias listas para aplicar muestra la ruta exacta
+   de las copias validadas. Usá Abrir carpeta de resultados para verlas y
+   consultar InformeTPS.txt.
+5. Para aplicar los cambios en la carpeta de origen, pulsá Sobrescribir TPS
+   de origen y confirmá la lista. El asistente respalda los originales y
+   reemplaza solo los TPS convertidos. Volvé a pulsar Analizar para
+   comprobar la compatibilidad de los archivos de origen.
 
 Ofertas.tps y Retiros.tps son prescindibles y pueden quedar sin migrar.
 Si corresponde retirarlos, el operador los elimina manualmente en cada

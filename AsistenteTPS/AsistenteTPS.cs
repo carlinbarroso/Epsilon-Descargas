@@ -9,8 +9,8 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Xml.Linq;
 
-[assembly: System.Reflection.AssemblyVersion("3.0.16.1")]
-[assembly: System.Reflection.AssemblyFileVersion("3.0.16.1")]
+[assembly: System.Reflection.AssemblyVersion("3.0.16.2")]
+[assembly: System.Reflection.AssemblyFileVersion("3.0.16.2")]
 
 internal sealed class AsistenteTPS : Form
 {
@@ -258,6 +258,7 @@ internal sealed class AsistenteTPS : Form
         estadoProgreso.Visible = barraProgreso.Visible = true;
         actualizarProgreso();
         reloj.Start();
+        string avisoConversion = null;
         try
         {
             if (sobrescribir)
@@ -280,7 +281,13 @@ internal sealed class AsistenteTPS : Form
             preparados = resultado.Preparados;
             reemplazar.Enabled = preparados != null && preparados.Count > 0;
             if (resultado.CarpetaResultados != null)
+            {
                 carpetaResultados = resultado.CarpetaResultados;
+                avisoConversion = "Las copias validadas quedaron en esta carpeta:" + Environment.NewLine +
+                    carpetaResultados + Environment.NewLine + Environment.NewLine +
+                    "Para aplicarlas en la carpeta de origen, todavía falta pulsar «Sobrescribir TPS de origen». " +
+                    "El asistente respaldará los originales antes de reemplazarlos.";
+            }
         }
         catch (OperationCanceledException)
         {
@@ -310,6 +317,9 @@ internal sealed class AsistenteTPS : Form
             abrirResultados.Enabled = carpetaResultados != null;
             seguirLog.Enabled = rutaLogMotor != null;
         }
+        if (avisoConversion != null)
+            MessageBox.Show(this, avisoConversion, "Copias listas para aplicar", MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
     }
 }
 
@@ -731,7 +741,7 @@ internal sealed class Perfil
             Directory.CreateDirectory(temporal);
             var registro = new List<string>(encabezado)
             {
-                "Carpeta validada: " + destino,
+                "Carpeta de copias validadas: " + destino,
                 String.Format("Convertidos: {0} | Copiados sin cambios: {1} | Fuera del catálogo: {2} | Pendientes: {3}",
                     plan.Count, compatibles.Count, omitidos.Count, pendientes.Count)
             };
@@ -793,6 +803,8 @@ internal sealed class Perfil
             }
             string texto = String.Join(Environment.NewLine, registro);
             avance.Report("Guardando los resultados");
+            registro.Insert(encabezado.Count + 2,
+                "Para aplicar los TPS convertidos, pulsá «Sobrescribir TPS de origen» en el asistente.");
             File.WriteAllLines(Path.Combine(temporal, "InformeTPS.txt"), registro.Concat(omitidos), System.Text.Encoding.UTF8);
             versionTPS.Save(Path.Combine(temporal, ArchivoVersion));
             cancelacion.ThrowIfCancellationRequested();

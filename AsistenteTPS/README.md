@@ -1,6 +1,12 @@
-# Asistente TPS 3.0.16.1
+# Asistente TPS 3.0.16.2
 
 El asistente comprueba y convierte archivos TopSpeed para Epsilon 3.0.16. El perfil de destino usa el esquema de `Epsilon_65.dct`.
+
+## Aplicar los TPS convertidos
+
+Al finalizar una conversión, el aviso **Copias listas para aplicar** muestra la ruta exacta de las copias validadas. Usá **Abrir carpeta de resultados** para revisar los archivos y `InformeTPS.txt`.
+
+Para instalar los TPS convertidos en la carpeta de origen, pulsá **Sobrescribir TPS de origen** y confirmá la lista. El asistente verifica las huellas y respalda los originales antes de reemplazarlos. Pulsá **Analizar** otra vez para verificar la compatibilidad en la carpeta de origen.
 
 ## Conversión parcial
 
@@ -9,8 +15,6 @@ Si el análisis identifica TPS con migración disponible y TPS del catálogo que
 Al confirmar, los TPS reconocidos se convierten y los que ya son compatibles se copian. El asistente valida cada archivo de salida. El informe documenta los pendientes y `VersionTPS.xml` marca la salida como parcial. Los fallos de lectura impiden la conversión del lote.
 
 **Ofertas y retiros.** `Ofertas.tps` y `Retiros.tps` son prescindibles y pueden quedar sin migrar. Si corresponde retirarlos, el operador los elimina manualmente en cada instalación.
-
-Las copias se generan en una carpeta de resultados. La acción **Sobrescribir TPS de origen** es independiente y respalda cada original que esté por reemplazar.
 
 ## Compilar en Windows
 
@@ -27,3 +31,5 @@ Colocá el ejecutable compilado junto a `PerfilTPS.xml`, `ComprobarTPS.exe`, `Ac
 - [Instrucciones de uso](LEEME.txt)
 - [Código del asistente](AsistenteTPS.cs)
 - [Perfil de conversión](PerfilTPS.xml)
+- [Notas de Asistente TPS 3.0.16.2](NOTAS-3.0.16.2.md)
+- [Notas de Asistente TPS 3.0.16.1](NOTAS-3.0.16.1.md)
