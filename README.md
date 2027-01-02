@@ -4,9 +4,9 @@
 
 | Producto | Instalador o ZIP | Publicación en GitHub |
 | --- | --- | --- |
-| Epsilon 3.0.16 | [Descargar instalador](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/v3.0.16/Epsilon_3.0.16.exe) | [Epsilon 3.0.16](https://github.com/carlinbarroso/Epsilon-Descargas/releases/tag/v3.0.16) |
+| Epsilon 3.0.17 | [Descargar instalador](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/v3.0.17/Epsilon_3.0.17.exe) | [Notas de Epsilon 3.0.17](https://github.com/carlinbarroso/Epsilon-Descargas/releases/tag/v3.0.17) |
 | AsistenteTPS 3.0.16.2 | [Descargar ZIP](https://github.com/carlinbarroso/Epsilon-Descargas/releases/download/asistentetps-v3.0.16.2/AsistenteTPS_3.0.16.2.zip) | [AsistenteTPS 3.0.16.2](https://github.com/carlinbarroso/Epsilon-Descargas/releases/tag/asistentetps-v3.0.16.2) |
-| Epsilon Migrador de Clientes 3.0.16, revisión 1 | [Descargar ZIP con la guía incluida](https://github.com/carlinbarroso/EpsilonMigradorClientes-Descargas/releases/download/v3.0.16-rev1/EpsilonMigradorClientes-3.0.16-rev1-doc1.zip) | [Guía de uso y notas de la revisión 1](https://github.com/carlinbarroso/EpsilonMigradorClientes-Descargas/releases/tag/v3.0.16-rev1) |
+| Epsilon Migrador de Clientes 3.0.17, revisión 1 | [Descargar ZIP](https://github.com/carlinbarroso/EpsilonMigradorClientes-Descargas/releases/download/v3.0.17-rev1/EpsilonMigradorClientes-3.0.17-rev1.zip) | [Notas de la revisión 1](https://github.com/carlinbarroso/EpsilonMigradorClientes-Descargas/releases/tag/v3.0.17-rev1) |
 
 Para actualizar Epsilon, cerralo en todos los puestos, respaldá la instalación y extraé el autoextraíble en una carpeta temporal. Conservá tus datos, configuración y licencias.
 
@@ -20,9 +20,9 @@ Al terminar la conversión, el asistente muestra la ruta de las copias validadas
 
 Para usar AsistenteTPS por separado, extraé todo el ZIP en una misma carpeta y ejecutá `AsistenteTPS.exe`. El perfil permite detección automática y selección de copias registradas de `Epsilon_63.dct`, `Epsilon_64.dct` y `Epsilon_6B.dct`. El destino es el esquema de `Epsilon_65.dct`. El ZIP incluye instrucciones en `LEEME.txt`.
 
-## Epsilon Migrador de Clientes 3.0.16, revisión 1
+## Epsilon Migrador de Clientes 3.0.17, revisión 1
 
-Usá el Migrador para actualizar los TPS de un puesto cliente a Epsilon 3.0.16. Extraé todo el ZIP en una carpeta propia y abrí `EpsilonMigradorClientes.exe`. La revisión 1 advierte qué TPS quedarán pendientes y pide confirmación antes de una conversión parcial.
+Usá el Migrador para actualizar los TPS de un puesto cliente a Epsilon 3.0.17. Extraé todo el ZIP en una carpeta propia y abrí `EpsilonMigradorClientes.exe`. El asistente advierte qué TPS quedarán pendientes y pide confirmación antes de una conversión parcial.
 
 ## Facturación
 
@@ -32,6 +32,6 @@ La facturación con Bit7 requiere la licencia y el registro de sus componentes e
 
 | Archivo | SHA-256 |
 | --- | --- |
-| `Epsilon_3.0.16.exe` | `3701c14e55de1c3242d5c7b1b8974da2ecb00c03f053a35bac2161712dad4b00` |
+| `Epsilon_3.0.17.exe` | `ea6683f462897b6cca8f360f637b656bfcfa9f6cb33e497dd22f010901224d91` |
 | `AsistenteTPS_3.0.16.2.zip` | `c208f2c7830abd084abe6e28cb9a65df77b463c07d1a064bda5c82972cab3055` |
-| `EpsilonMigradorClientes-3.0.16-rev1-doc1.zip` | `e5b2183a13a495727bc8fc7fb317e1db766070e207b69fd74b87cbc2134e0715` |
+| `EpsilonMigradorClientes-3.0.17-rev1.zip` | `20fcd65fc600592c825fa82dcf97b521b4e8a8dd6da5aadf0c84d3a0da267d93` |
